@@ -1,0 +1,102 @@
+// Eén Pokémon: soort | ability | item | 4 moves. Pas gerust aan.
+const mon = (species, ability, item, ...moves) => ({ species, ability, item, moves });
+
+export const TRAINERS = [
+  { id: 'brock', name: 'Brock', title: 'Gym Leader · Rock', level: 48,
+    intro: 'Eens kijken of je door steen heen komt.',
+    team: [
+      mon('Geodude', 'Sturdy', '', 'Rock Throw', 'Bulldoze', 'Rock Polish', 'Defense Curl'),
+      mon('Onix', 'Sturdy', 'Oran Berry', 'Rock Tomb', 'Dig', 'Stealth Rock', 'Screech'),
+    ] },
+  { id: 'misty', name: 'Misty', title: 'Gym Leader · Water', level: 50,
+    intro: 'Het water staat klaar. Jij ook?',
+    team: [
+      mon('Staryu', 'Natural Cure', '', 'Water Pulse', 'Swift', 'Recover', 'Thunder Wave'),
+      mon('Starmie', 'Natural Cure', 'Sitrus Berry', 'Surf', 'Psychic', 'Ice Beam', 'Recover'),
+    ] },
+  { id: 'whitney', name: 'Whitney', title: 'Gym Leader · Normal', level: 52,
+    intro: 'Mijn Miltank is liever dan ze eruitziet. Meestal.',
+    team: [
+      mon('Clefairy', 'Magic Guard', 'Eviolite', 'Metronome', 'Moonblast', 'Encore', 'Thunder Wave'),
+      mon('Miltank', 'Scrappy', 'Leftovers', 'Rollout', 'Body Slam', 'Milk Drink', 'Zen Headbutt'),
+    ] },
+  { id: 'lance', name: 'Lance', title: 'Champion · Dragon', level: 50,
+    intro: 'Draken buigen voor niemand.',
+    team: [
+      mon('Gyarados', 'Intimidate', '', 'Waterfall', 'Crunch', 'Ice Fang', 'Dragon Dance'),
+      mon('Aerodactyl', 'Pressure', '', 'Stone Edge', 'Wing Attack', 'Earthquake', 'Crunch'),
+      mon('Charizard', 'Blaze', '', 'Flamethrower', 'Air Slash', 'Dragon Pulse', 'Slash'),
+      mon('Dragonite', 'Inner Focus', '', 'Outrage', 'Thunder', 'Fire Blast', 'Extreme Speed'),
+      mon('Dragonite', 'Inner Focus', '', 'Dragon Claw', 'Blizzard', 'Thunder Wave', 'Hyper Beam'),
+      mon('Dragonite', 'Multiscale', 'Sitrus Berry', 'Outrage', 'Fire Punch', 'Extreme Speed', 'Dragon Dance'),
+    ] },
+  { id: 'steven', name: 'Steven', title: 'Champion · Steel', level: 52,
+    intro: 'Ik verzamel zeldzame stenen. En overwinningen.',
+    team: [
+      mon('Skarmory', 'Sturdy', '', 'Spikes', 'Steel Wing', 'Aerial Ace', 'Roar'),
+      mon('Claydol', 'Levitate', '', 'Earthquake', 'Psychic', 'Light Screen', 'Reflect'),
+      mon('Aggron', 'Rock Head', '', 'Head Smash', 'Iron Tail', 'Earthquake', 'Dragon Claw'),
+      mon('Cradily', 'Storm Drain', '', 'Giga Drain', 'Ancient Power', 'Sludge Bomb', 'Recover'),
+      mon('Armaldo', 'Battle Armor', '', 'X-Scissor', 'Rock Slide', 'Aqua Tail', 'Swords Dance'),
+      mon('Metagross', 'Clear Body', 'Sitrus Berry', 'Meteor Mash', 'Zen Headbutt', 'Earthquake', 'Bullet Punch'),
+    ] },
+  { id: 'cynthia', name: 'Cynthia', title: 'Champion · Sinnoh', level: 54,
+    intro: 'Laat me zien wat jij en je team geleerd hebben.',
+    team: [
+      mon('Spiritomb', 'Pressure', 'Leftovers', 'Dark Pulse', 'Shadow Ball', 'Will-O-Wisp', 'Sucker Punch'),
+      mon('Roserade', 'Natural Cure', '', 'Energy Ball', 'Sludge Bomb', 'Shadow Ball', 'Toxic Spikes'),
+      mon('Gastrodon', 'Storm Drain', '', 'Earth Power', 'Scald', 'Ice Beam', 'Recover'),
+      mon('Lucario', 'Inner Focus', '', 'Aura Sphere', 'Flash Cannon', 'Dragon Pulse', 'Extreme Speed'),
+      mon('Milotic', 'Marvel Scale', 'Flame Orb', 'Scald', 'Ice Beam', 'Recover', 'Mirror Coat'),
+      mon('Garchomp', 'Rough Skin', 'Sitrus Berry', 'Earthquake', 'Dragon Claw', 'Stone Edge', 'Swords Dance'),
+    ] },
+  { id: 'n', name: 'N', title: 'Koning van Team Plasma', level: 54,
+    intro: 'Ik hoor wat jouw Pokémon zeggen.',
+    team: [
+      mon('Zekrom', 'Teravolt', '', 'Fusion Bolt', 'Outrage', 'Zen Headbutt', 'Crunch'),
+      mon('Carracosta', 'Sturdy', '', 'Waterfall', 'Stone Edge', 'Crunch', 'Shell Smash'),
+      mon('Vanilluxe', 'Ice Body', '', 'Ice Beam', 'Flash Cannon', 'Blizzard', 'Freeze-Dry'),
+      mon('Archeops', 'Defeatist', '', 'Stone Edge', 'Acrobatics', 'Dragon Claw', 'U-turn'),
+      mon('Zoroark', 'Illusion', '', 'Night Slash', 'Flamethrower', 'Focus Blast', 'U-turn'),
+      mon('Klinklang', 'Clear Body', '', 'Gear Grind', 'Wild Charge', 'Shift Gear', 'Return'),
+    ] },
+  { id: 'leon', name: 'Leon', title: 'Champion · Galar', level: 55,
+    intro: 'Champion time! Geef alles wat je hebt.',
+    team: [
+      mon('Aegislash', 'Stance Change', 'Leftovers', 'Shadow Ball', 'Flash Cannon', 'King\'s Shield', 'Shadow Sneak'),
+      mon('Dragapult', 'Clear Body', '', 'Dragon Darts', 'Phantom Force', 'Flamethrower', 'U-turn'),
+      mon('Haxorus', 'Mold Breaker', '', 'Outrage', 'Earthquake', 'Poison Jab', 'Dragon Dance'),
+      mon('Seismitoad', 'Water Absorb', '', 'Earth Power', 'Surf', 'Sludge Wave', 'Stealth Rock'),
+      mon('Rillaboom', 'Overgrow', '', 'Grassy Glide', 'Wood Hammer', 'Knock Off', 'High Horsepower'),
+      mon('Charizard', 'Solar Power', 'Charcoal', 'Fire Blast', 'Air Slash', 'Solar Beam', 'Dragon Pulse'),
+    ] },
+  { id: 'red', name: 'Red', title: 'Mt. Silver', level: 58,
+    intro: '...',
+    team: [
+      mon('Pikachu', 'Static', 'Light Ball', 'Volt Tackle', 'Iron Tail', 'Quick Attack', 'Thunderbolt'),
+      mon('Lapras', 'Water Absorb', '', 'Surf', 'Blizzard', 'Psychic', 'Body Slam'),
+      mon('Snorlax', 'Thick Fat', 'Leftovers', 'Body Slam', 'Crunch', 'Earthquake', 'Rest'),
+      mon('Venusaur', 'Overgrow', '', 'Giga Drain', 'Sludge Bomb', 'Sleep Powder', 'Leech Seed'),
+      mon('Charizard', 'Blaze', '', 'Flare Blitz', 'Air Slash', 'Dragon Pulse', 'Earthquake'),
+      mon('Blastoise', 'Torrent', '', 'Surf', 'Ice Beam', 'Flash Cannon', 'Focus Blast'),
+    ] },
+];
+
+export const PRESETS = {
+  'Gebalanceerd': [
+    mon('Venusaur', 'Overgrow', 'Leftovers', 'Giga Drain', 'Sludge Bomb', 'Leech Seed', 'Synthesis'),
+    mon('Arcanine', 'Intimidate', '', 'Flare Blitz', 'Extreme Speed', 'Wild Charge', 'Close Combat'),
+    mon('Vaporeon', 'Water Absorb', 'Sitrus Berry', 'Surf', 'Ice Beam', 'Wish', 'Protect'),
+    mon('Jolteon', 'Volt Absorb', '', 'Thunderbolt', 'Shadow Ball', 'Volt Switch', 'Thunder Wave'),
+    mon('Machamp', 'No Guard', '', 'Dynamic Punch', 'Stone Edge', 'Knock Off', 'Bullet Punch'),
+    mon('Gardevoir', 'Trace', '', 'Moonblast', 'Psychic', 'Shadow Ball', 'Calm Mind'),
+  ],
+  'Offensief': [
+    mon('Garchomp', 'Rough Skin', 'Life Orb', 'Earthquake', 'Outrage', 'Stone Edge', 'Swords Dance'),
+    mon('Greninja', 'Torrent', '', 'Surf', 'Dark Pulse', 'Ice Beam', 'Water Shuriken'),
+    mon('Scizor', 'Technician', '', 'Bullet Punch', 'U-turn', 'Close Combat', 'Swords Dance'),
+    mon('Gengar', 'Cursed Body', '', 'Shadow Ball', 'Sludge Wave', 'Focus Blast', 'Thunderbolt'),
+    mon('Togekiss', 'Serene Grace', 'Leftovers', 'Air Slash', 'Dazzling Gleam', 'Roost', 'Thunder Wave'),
+    mon('Infernape', 'Blaze', '', 'Close Combat', 'Flare Blitz', 'Mach Punch', 'U-turn'),
+  ],
+};

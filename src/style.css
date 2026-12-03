@@ -1,0 +1,28 @@
+:root { --bg:#101522; --panel:#1b2336; --line:#323d59; --text:#eef1f8; --muted:#9aa5c0; --accent:#ffcb47; }
+* { box-sizing: border-box; }
+body { margin:0; background:var(--bg); color:var(--text); font:16px/1.5 system-ui, sans-serif; }
+main { max-width:760px; margin:0 auto; padding:16px; }
+h1 { margin:.4em 0; } h2, h3, p { margin:.3em 0; }
+button, select, textarea { font:inherit; color:var(--text); background:var(--panel); border:1px solid var(--line); border-radius:8px; padding:8px 12px; }
+button { cursor:pointer; } button:hover:not(:disabled) { border-color:var(--accent); } button:disabled { opacity:.4; cursor:default; }
+:focus-visible { outline:2px solid var(--accent); outline-offset:2px; }
+textarea { display:block; width:100%; margin-top:8px; } textarea[hidden] { display:none; }
+.quiet { background:transparent; color:var(--muted); }
+.muted, small { color:var(--muted); } .error { color:#ff8b8b; }
+blockquote { margin:8px 0; border-left:3px solid var(--accent); padding-left:12px; }
+.ladder { list-style:none; padding:0; }
+.trainer { display:flex; justify-content:space-between; align-items:center; gap:12px; background:var(--panel); border:1px solid var(--line); border-radius:12px; padding:12px; margin-bottom:8px; }
+.trainer.beaten { border-color:var(--accent); } .trainer.locked { opacity:.55; }
+.grid { display:grid; grid-template-columns:repeat(auto-fill, minmax(200px, 1fr)); gap:8px; margin:8px 0; }
+.card { display:flex; flex-direction:column; gap:6px; text-align:left; } .card.chosen { border-color:var(--accent); border-width:2px; }
+.row { display:flex; justify-content:space-between; align-items:center; gap:8px; flex-wrap:wrap; }
+.field { display:grid; grid-template-columns:1fr 1fr; gap:12px; }
+.mon { background:var(--panel); border-radius:12px; padding:12px; min-height:150px; }
+progress { width:100%; accent-color:#5fd18a; margin-top:8px; }
+.log { height:180px; overflow-y:auto; border:1px solid var(--line); border-radius:8px; padding:8px 12px; margin-top:12px; font-size:14px; }
+.types { display:flex; gap:4px; }
+.type { font-size:12px; border-radius:4px; padding:0 6px; background:var(--c, #666); color:#10131c; font-weight:600; }
+.moves .move { border-left:8px solid var(--c, #666); }
+.normal{--c:#b8b8a0}.fire{--c:#f08a4b}.water{--c:#6c9ef0}.electric{--c:#f5d34b}.grass{--c:#7fcb5c}.ice{--c:#9ad9d9}
+.fighting{--c:#d9655c}.poison{--c:#b86fc0}.ground{--c:#dcbf6a}.flying{--c:#a99bf0}.psychic{--c:#f57a9c}.bug{--c:#aebd38}
+.rock{--c:#bca848}.ghost{--c:#8b73b5}.dragon{--c:#8a63f5}.dark{--c:#a08876}.steel{--c:#b8b8d0}.fairy{--c:#ee9cc4}
